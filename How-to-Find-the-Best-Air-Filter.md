@@ -1,6 +1,6 @@
 Air is important resource that is needed by every living organism. Without air life would not be possible, but do you know that the air you breathe at most places is contaminated by several airborne particles. It contains dust, pollen, mold, bacteria and other particles, which can cause different types of respiratory diseases.
 
-Fresh air is accessible at remote places. An air filter is the best solution to this problem, which can remove most of the pollutants from contaminated air and make it breathable. There are different types of air filters such as for homes there are home air filters and for commercial purposes there are various types of **[industrial air filters]**(https://killerfilter.com/industrial-filter-housings.html).
+Fresh air is accessible at remote places. An air filter is the best solution to this problem, which can remove most of the pollutants from contaminated air and make it breathable. There are different types of air filters such as for homes there are home air filters and for commercial purposes there are various types of [industrial air filters](https://killerfilter.com/industrial-filter-housings.html).
  
 What is the need of air filters?
 
